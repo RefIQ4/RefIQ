@@ -1,0 +1,24 @@
+{
+  "name": "RefIQ",
+  "short_name": "RefIQ",
+  "description": "Free hockey officiating education: 860+ cited situations, animated play simulator, casebook trainer, penalty lab and practice certification exam across eight leagues.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#C65F12",
+  "icons": [
+    {
+      "src": "/refiq-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/refiq-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
