@@ -1,5 +1,5 @@
 // Bump this cache version on EVERY RefIQ publish, including content-only releases.
-const CACHE='refiq-core-v31.2';
+const CACHE='refiq-core-v31.3';
 const CORE=['/index.html','/styles.css','/data.js'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(CORE.map(x=>new Request(x,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('refiq-core-')&&key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
