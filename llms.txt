@@ -1,0 +1,17 @@
+# RefIQ
+
+> RefIQ is a free hockey officiating education site with rules quizzes, video clips, and animated officiating simulations.
+
+RefIQ covers USA Hockey, IIHF, NHL, NCAA, Hockey Canada, NFHS, and AHL rules. Consult the applicable governing body's official rulebook for authoritative rulings.
+
+## Training resources
+
+- [Home](https://refiq.top/): Explore RefIQ's hockey officiating training tools.
+- [Rulebook Center](https://refiq.top/rulebook-center/): Browse hockey rules and rulebook resources.
+- [Certification Practice](https://refiq.top/certification-practice/): Practice hockey officiating rules with quizzes.
+- [Video Room](https://refiq.top/video-room/): Study officiating situations through video clips.
+- [Game Simulator](https://refiq.top/game-simulator/): Practice officiating decisions in animated game scenarios.
+
+## Contact
+
+- [RefIQ](mailto:RefIQ.official@gmail.com)
